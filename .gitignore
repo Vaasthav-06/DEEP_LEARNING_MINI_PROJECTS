@@ -1,0 +1,15 @@
+# Ignore dependency folders
+node_modules/
+.vs/
+bin/
+obj/
+
+# Ignore environment/secret files
+.env
+
+# Ignore OS-generated files
+Thumbs.db
+.DS_Store
+
+venv/
+*.csv
